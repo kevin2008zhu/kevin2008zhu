@@ -2,7 +2,7 @@
 
 I'm Kevin:
 
-- Math/CS/AI @ Vanderbilt 💻
+- Math & CS @ Vanderbilt 💻
 - Bay Area native 🌉
 - Amateur table tennis player 🏓
 
